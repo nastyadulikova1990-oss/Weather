@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <color name="black">#FF000000</color>
+        <color name="weather_primary">#1565C0</color>
+        <color name="weather_on_primary">#FFFFFFFF</color>
+        <color name="weather_surface">#E3F2FD</color>
+        <color name="weather_on_surface">#0D47A1</color>
+        <color name="weather_accent">#FF7043</color>
+        <color name="weather_secondary">#90CAF9</color>
+    </resources>

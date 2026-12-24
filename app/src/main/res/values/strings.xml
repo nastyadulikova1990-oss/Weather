@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="city_name">Оренбург</string>
+    <string name="current_temp">-20 C</string>
+    <string name="current_condition">Облачно, небольшой снег</string>
+    <string name="day1_temp">Сегодня: -20 / -22 C</string>
+    <string name="day2_temp">Завтра: -30 / -31 C</string>
+    <string name="day3_temp">Послезавтра: -19 / -20 C</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_open">Открыть</string>
+</resources>

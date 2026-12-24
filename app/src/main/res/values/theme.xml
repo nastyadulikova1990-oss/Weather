@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Weather" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/weather_primary</item>
+        <item name="colorPrimaryDark">@color/weather_primary</item>
+        <item name="colorOnPrimary">@color/weather_on_primary</item>
+        <item name="colorAccent">@color/weather_accent</item>
+        <item name="android:windowBackground">@color/weather_surface</item>
+        <item name="android:textColorPrimary">@color/weather_on_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+</resources>
